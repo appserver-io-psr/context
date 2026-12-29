@@ -29,7 +29,7 @@ namespace AppserverIo\Psr\Context;
  * @link      https://github.com/appserver-io-psr/context
  * @link      http://www.appserver.io
  */
-class ArrayContextTest extends \PHPUnit_Framework_TestCase
+class ArrayContextTest extends \PHPUnit\Framework\TestCase
 {
 
     /**
@@ -44,7 +44,7 @@ class ArrayContextTest extends \PHPUnit_Framework_TestCase
      *
      * @return void
      */
-    public function setUp()
+    public function setUp(): void
     {
         $this->context = new ArrayContext();
     }
